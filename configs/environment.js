@@ -18,5 +18,5 @@ export function loadCredentials() {
     throw new Error('Укажите E2E_USER_EMAIL и E2E_USER_PASSWORD учебного аккаунта в .env или в окружении.');
   }
 
-  return { email: email.trim(), password };
+  return { email: email.trim().toLowerCase(), password };
 }
